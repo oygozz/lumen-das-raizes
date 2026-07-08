@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071512">
+  <title>Lúmen das Raízes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" aria-label="Lúmen das Raízes"></canvas>
+
+    <div id="hud" class="hud hidden">
+      <div class="hud-card">
+        <span>Vida</span>
+        <div class="bar"><i id="health-fill"></i></div>
+        <span>Energia</span>
+        <div class="bar energy"><i id="energy-fill"></i></div>
+      </div>
+      <div class="hud-card small">
+        <span>Poder atual</span>
+        <strong id="current-power">Essência Adormecida</strong>
+      </div>
+      <div id="fps-counter" class="fps hidden">0 FPS</div>
+    </div>
+
+    <section id="overlay" class="overlay"></section>
+    <div class="vignette" aria-hidden="true"></div>
+  </main>
+
+  <script src="data/defaultSettings.js"></script>
+  <script src="data/abilities.js"></script>
+  <script src="data/saveSchema.js"></script>
+  <script src="engine/SaveSystem.js"></script>
+  <script src="engine/InputManager.js"></script>
+  <script src="engine/AudioManager.js"></script>
+  <script src="engine/UIManager.js"></script>
+  <script src="systems/CollisionSystem.js"></script>
+  <script src="systems/CameraSystem.js"></script>
+  <script src="systems/ParticleSystem.js"></script>
+  <script src="systems/AbilityManager.js"></script>
+  <script src="systems/CombatSystem.js"></script>
+  <script src="entities/Player.js"></script>
+  <script src="entities/Enemy.js"></script>
+  <script src="engine/Game.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
